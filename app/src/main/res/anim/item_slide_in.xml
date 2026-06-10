@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    item_slide_in.xml — animation d'introduction pour chaque item du RecyclerView.
+    Chaque card glisse depuis la droite et monte en opacité.
+    Durée : 350ms avec interpolateur décélérant (effet naturel).
+-->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:anim/decelerate_interpolator">
+
+    <!-- Glissement horizontal : de droite vers la position finale -->
+    <translate
+        android:fromXDelta="100%p"
+        android:toXDelta="0"
+        android:duration="350" />
+
+    <!-- Fondu entrant : de transparent à opaque -->
+    <alpha
+        android:fromAlpha="0.0"
+        android:toAlpha="1.0"
+        android:duration="350" />
+
+</set>

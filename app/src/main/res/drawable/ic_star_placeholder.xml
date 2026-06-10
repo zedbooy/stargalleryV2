@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ic_star_placeholder.xml — icône étoile utilisée comme placeholder
+    pendant le chargement de l'image Glide.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Fond circulaire gris clair -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M12,12m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+
+    <!-- Étoile dorée au centre -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M12,5.5l1.55,3.14 3.47,0.51 -2.51,2.44 0.59,3.45L12,13.27 9.9,14.54l0.59,-3.45L8,8.65l3.47,-0.51z" />
+
+</vector>
